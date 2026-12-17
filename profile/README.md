@@ -2,15 +2,15 @@
 
 **器灵AI（ToolSouls）** 是面向内容创作者与开发者的 AI 工具与 API 平台，提供热点榜单、短视频文案提取、文本去 AI 率、爆款提示词生成等能力，并通过 AI Skills、Python SDK 和 API 接入工作流。
 
-**官方网站：** [toolsoul.daniu7.cn](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=organization&utm_campaign=profile)
+**官方网站：** [daniu7.cn](https://daniu7.cn/?utm_source=github&utm_medium=organization&utm_campaign=profile)
 
 ## 官方入口
 
-- [产品与服务](https://toolsoul.daniu7.cn/products?utm_source=github&utm_medium=organization&utm_campaign=profile)
-- [API](https://toolsoul.daniu7.cn/apis?utm_source=github&utm_medium=organization&utm_campaign=profile)
-- [API 权益套餐](https://toolsoul.daniu7.cn/api-entitlements?utm_source=github&utm_medium=organization&utm_campaign=profile)
-- [器灵AI Skills 广场](https://toolsoul.daniu7.cn/skills?utm_source=github&utm_medium=organization&utm_campaign=profile)
-- [关于器灵AI](https://toolsoul.daniu7.cn/about?utm_source=github&utm_medium=organization&utm_campaign=profile)
+- [产品与服务](https://daniu7.cn/products?utm_source=github&utm_medium=organization&utm_campaign=profile)
+- [API](https://daniu7.cn/apis?utm_source=github&utm_medium=organization&utm_campaign=profile)
+- [API 权益套餐](https://daniu7.cn/api-entitlements?utm_source=github&utm_medium=organization&utm_campaign=profile)
+- [器灵AI Skills 广场](https://daniu7.cn/skills?utm_source=github&utm_medium=organization&utm_campaign=profile)
+- [关于器灵AI](https://daniu7.cn/about?utm_source=github&utm_medium=organization&utm_campaign=profile)
 
 ## 官方开源项目
 
@@ -26,4 +26,4 @@
 
 ToolSouls 是器灵AI的官方 GitHub 组织，用于发布官方 SDK、Skills、开源工具和接入示例。
 
-**官网：** https://toolsoul.daniu7.cn
+**官网：** https://daniu7.cn
